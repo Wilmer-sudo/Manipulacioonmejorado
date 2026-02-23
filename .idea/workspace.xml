@@ -1,12 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="de8ca01a-c275-45a3-b412-022d3851227d" name="Changes" comment="" />
+    <list default="true" id="de8ca01a-c275-45a3-b412-022d3851227d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/MANIPULACIÓN/Estructura del Proyecto.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MANIPULACIÓN/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MANIPULACIÓN/modelos/producto.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MANIPULACIÓN/modelos/servicios/inventario.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Manipulación.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Manipulación.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Wilmer-sudo"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Wilmer-sudo/Manipulacioon.git",
+    "accountId": "f44f95d9-0d4c-4c2a-a334-f2c236d10dc8"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 6
 }]]></component>
@@ -18,8 +47,13 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.inventario.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.producto.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
     "junie.onboarding.icon.badge.shown": "true",
     "to.speed.mode.migration.done": "true"
   }
